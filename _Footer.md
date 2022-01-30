@@ -1,1 +1,1 @@
-Instalaciones a seguir.[Escríbame Aquí. ](contact)
+Instalaciones a seguir.[Escríbame Aquí. ](Home)
