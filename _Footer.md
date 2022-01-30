@@ -1,1 +1,1 @@
-My Footer
+Instalaciones a seguir.
